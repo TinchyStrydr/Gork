@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules
+
+# Environment variables
+.env
+
+# Session & cache files
+/auth_info_baileys
+/.wwebjs_auth
+/.wwebjs_cache
+
+# IDE specific files
+.vscode/
+.idea/
